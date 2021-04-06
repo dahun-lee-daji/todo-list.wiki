@@ -2,13 +2,15 @@
 
 ## Issue Convention
 
-`{요구사항 제목 or 구현할 기능의 제목}`
+`[BE|FE] {요구사항 제목 or 구현할 기능의 제목}`
+
+- example : `[BE] Spring Data JDBC를 통한 데이터베이스 연동`
 
 ## Branch Convention
 
 `{branch header}/{issue number}/{short description}`
 
-`feature/22/login`
+- example : `feature/22/card`
 
 ## Commit Convention
 
@@ -27,3 +29,5 @@
     - test : 테스트 코드 수정에 대한 커밋
 
 - example : `feat: Add Card create logic (#12)`
+
+본문은 최대한 상세하게 한글로 작성하도록 한다.
