@@ -4,7 +4,7 @@
 
 ### Card Create
 
-카드를 하나 생성(add)
+- Description : 카드를 하나 생성(add)
 
 - Request
 
@@ -22,7 +22,7 @@ POST /api/cards
 
 ### Card Read
 
-카드를 모두 읽음
+- Description : 카드를 모두 읽음
 
 - Request
 
@@ -40,7 +40,7 @@ GET /api/cards
 
 ### Card Update
 
-특정 카드 하나를 수정
+- Description : 특정 카드 하나를 수정
 
 - Request
 
@@ -58,7 +58,7 @@ PUT /api/cards/{cardId}
 
 ### Card Delete
 
-특정 카드 하나를 삭제
+- Description : 특정 카드 하나를 삭제
 
 - Request
 
@@ -80,7 +80,7 @@ DELETE /api/cards/{cardId}
 
 ### Item Create
 
-아이템(=Column) 하나를 추가
+- Description : 아이템(=Column) 하나를 추가
 
 - Request
 
@@ -98,7 +98,7 @@ POST /api/items
 
 ### Item Read
 
-아이템 하나를 가져옴
+- Description : 아이템 하나를 가져옴
 
 - Request
 
@@ -116,7 +116,7 @@ GET /api/items
 
 ### Item Update
 
-특정 아이템 하나를 수정. (title만 수정)
+- Description : 특정 아이템 하나를 수정. (title만 수정)
 
 - Request
 
@@ -134,7 +134,7 @@ POST /api/items/{itemId}
 
 ### Item Delete
 
-특정 아이템 하나를 삭제
+- Description : 특정 아이템 하나를 삭제
 
 - Request
 
@@ -154,7 +154,7 @@ DELETE /api/items/{itemId}
 
 ## History API
 
-히스토리를 모두 가져옴
+- Description : 히스토리를 모두 가져옴
 
 ### History Read
 
