@@ -4,11 +4,69 @@
 
 ### Card Create
 
+- Request
+
+```http
+[POST] /api/cards
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
+
 ### Card Read
+
+- Request
+
+```http
+[GET] /api/cards
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
 
 ### Card Update
 
+- Request
+
+```http
+[PUT] /api/cards/{cardId}
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
+
 ### Card Delete
+
+- Request
+
+```http
+[DELETE] /api/cards/{cardId}
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
+
+
 
 ---
 
@@ -16,11 +74,67 @@
 
 ### Item Create
 
+- Request
+
+```http
+[POST] /api/items
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
+
 ### Item Read
+
+- Request
+
+```http
+[GET] /api/items
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
 
 ### Item Update
 
+- Request
+
+```http
+[POST] /api/items/{itemId}
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
+
 ### Item Delete
+
+- Request
+
+```http
+[DELETE] /api/items/{itemId}
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
 
 ---
 
@@ -28,6 +142,22 @@
 
 ### History Read
 
+- Request
+
+```http
+[GET] /api/histories
+```
+
+- Response
+
+```json
+{
+		"cardId" : "{cardId}"
+}
+```
+
+- History의 create는 서버에서 모든 api가 호출될 때 마다 호출되도록 구현
+- History의 update/delete는 불가능하도록 구현
 ---
 
 ## References
