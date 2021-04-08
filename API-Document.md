@@ -175,3 +175,4 @@
 ### API Documentation
 - https://learning.postman.com/docs/publishing-your-api/documenting-your-api/
 - https://swagger.io/resources/articles/documenting-apis-with-swagger/
+- https://stripe.com/docs/api/expanding_objects
