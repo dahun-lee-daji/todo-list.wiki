@@ -1,3 +1,1 @@
-
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cc407403-84af-4015-ad40-cb7796640089/todolist_erd.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cc407403-84af-4015-ad40-cb7796640089/todolist_erd.png)
+<img width="521" alt="todolist_erd" src="https://user-images.githubusercontent.com/62940574/113985110-c39fc700-9886-11eb-9e79-34f91926509d.png">
