@@ -2,21 +2,30 @@
 
 ## Manual
 
-### User
+### Card CRUD
 
-### Question
+### Item CRUD
 
-### Answer
+### History view
+
+---
 
 ## Design
 
 ### Database
 
 - [[ Database Schema ]]
-- [[ URL & API ]]
+
+### API
+
+- [[ API Document ]]
+
+---
 
 ## Develop
 
-- [[Naming Conventions]]
+- [[ Naming Conventions ]]
+
+---
 
 ## Error Report
