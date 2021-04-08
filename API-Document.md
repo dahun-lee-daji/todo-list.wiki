@@ -7,14 +7,14 @@
 - Request
 
 ```http
-[POST] /api/cards
+POST /api/cards
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -23,14 +23,14 @@
 - Request
 
 ```http
-[GET] /api/cards
+GET /api/cards
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -39,14 +39,14 @@
 - Request
 
 ```http
-[PUT] /api/cards/{cardId}
+PUT /api/cards/{cardId}
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -55,18 +55,16 @@
 - Request
 
 ```http
-[DELETE] /api/cards/{cardId}
+DELETE /api/cards/{cardId}
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
-
-
 
 ---
 
@@ -77,14 +75,14 @@
 - Request
 
 ```http
-[POST] /api/items
+POST /api/items
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -93,14 +91,14 @@
 - Request
 
 ```http
-[GET] /api/items
+GET /api/items
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -109,14 +107,14 @@
 - Request
 
 ```http
-[POST] /api/items/{itemId}
+POST /api/items/{itemId}
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -125,14 +123,14 @@
 - Request
 
 ```http
-[DELETE] /api/items/{itemId}
+DELETE /api/items/{itemId}
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
@@ -145,14 +143,14 @@
 - Request
 
 ```http
-[GET] /api/histories
+GET /api/histories
 ```
 
 - Response
 
 ```json
 {
-		"cardId" : "{cardId}"
+	"cardId" : "{cardId}"
 }
 ```
 
