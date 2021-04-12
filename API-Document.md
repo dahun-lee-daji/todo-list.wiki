@@ -14,28 +14,8 @@ POST /api/cards
 
 - Response
 
-```json
-{
-	"cardId" : "{cardId}"
-}
 ```
-
-### Card Read
-
-- Description : 카드를 모두 읽음 -> 현재는 사용안함
-
-- Request
-
-```http
-GET /api/cards
-```
-
-- Response
-
-```json
-{
-	"cardId" : "{cardId}"
-}
+no response body
 ```
 
 ### Card Update
@@ -50,10 +30,8 @@ PUT /api/cards/{cardId}
 
 - Response
 
-```json
-{
-	"cardId" : "{cardId}"
-}
+```
+no response body
 ```
 
 ### Card Delete
@@ -68,10 +46,8 @@ DELETE /api/cards/{cardId}
 
 - Response
 
-```json
-{
-	"cardId" : "{cardId}"
-}
+```
+no response body
 ```
 
 ---
@@ -90,51 +66,70 @@ POST /api/columns
 
 - Response
 
-```json
-{
-	"cardId" : "{cardId}"
-}
+```
+no response body
 ```
 
 ### Column Read
 
-- Description : 칼럼 하나를 가져옴
+- Description : 특정 Column의 카드들을 모두 가져옴
 
 - Request
 
 ```http
-GET /api/columns
+GET /api/columns/{columnId}
 ```
 
 - Response
 
 ```json
-{
-	"cardId" : "{cardId}"
-}
+[
+   {
+     "cardId":1,
+     "title":"title1",
+     "content":"content1",
+     "isApp":true,
+     "position":65535,
+     "createdTime":"2021-04-12 13:41:12"
+   }, 
+   { 
+     "cardId":2,
+     "title":"title2",
+     "content":"content2",
+     "isApp":true,
+     "position":131070,
+     "createdTime":"2021-04-12 13:41:12"
+   }, 
+   {
+     "cardId":3,
+     "title":"title3",
+     "content":"content3",
+     "isApp":false,
+     "position":262140,
+     "createdTime":"2021-04-12 13:41:12"
+   }
+]
 ```
 
 ### Column Update
 
-- Description : 특정 아이템 하나를 수정. (title만 수정)
+- Description : 특정 Column을 수정 (title만 수정)
 
 - Request
 
 ```http
-POST /api/columns/{columnId}
+PUT /api/columns/{columnId}
 ```
 
 - Response
 
-```json
-{
-	"cardId" : "{cardId}"
-}
+```
+no response body
 ```
 
 ### Column Delete
 
-- Description : 특정 아이템 하나를 삭제
+- Description : 특정 Column 하나를 삭제
 
 - Request
 
@@ -144,17 +139,15 @@ DELETE /api/columns/{columnId}
 
 - Response
 
-```json
-{
-	"cardId" : "{cardId}"
-}
+```
+no response body
 ```
 
 ---
 
 ## History API
 
-- Description : 히스토리를 모두 가져옴
+- Description : History를 모두 가져옴
 
 ### History Read
 
@@ -167,9 +160,26 @@ GET /api/histories
 - Response
 
 ```json
-{
-	"cardId" : "{cardId}"
-}
+
+[
+  {
+     "author":"August",
+     "title":"title1",
+     "action":"add",
+     "from":null,
+     "to":"ToDo",
+     "date":"2021-04-12 13:47:36"
+  },
+  {
+     "author":"roach",
+     "title":"title2",
+     "action":"move",
+     "from":"ToDo",
+     "to":"Doing",
+     "date":"2021-04-12 13:47:36"
+  }
+]
+
 ```
 
 - History의 create는 서버에서 모든 api가 호출될 때 마다 호출되도록 구현
