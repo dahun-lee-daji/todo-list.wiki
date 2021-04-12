@@ -22,7 +22,7 @@ POST /api/cards
 
 ### Card Read
 
-- Description : 카드를 모두 읽음
+- Description : 카드를 모두 읽음 -> 현재는 사용안함
 
 - Request
 
@@ -76,16 +76,16 @@ DELETE /api/cards/{cardId}
 
 ---
 
-## Item API
+## Column API
 
-### Item Create
+### Column Create
 
-- Description : 아이템(=Column) 하나를 추가
+- Description : 칼럼 하나를 추가
 
 - Request
 
 ```http
-POST /api/items
+POST /api/columns
 ```
 
 - Response
@@ -96,14 +96,14 @@ POST /api/items
 }
 ```
 
-### Item Read
+### Column Read
 
-- Description : 아이템 하나를 가져옴
+- Description : 칼럼 하나를 가져옴
 
 - Request
 
 ```http
-GET /api/items
+GET /api/columns
 ```
 
 - Response
@@ -114,14 +114,14 @@ GET /api/items
 }
 ```
 
-### Item Update
+### Column Update
 
 - Description : 특정 아이템 하나를 수정. (title만 수정)
 
 - Request
 
 ```http
-POST /api/items/{itemId}
+POST /api/columns/{columnId}
 ```
 
 - Response
@@ -132,14 +132,14 @@ POST /api/items/{itemId}
 }
 ```
 
-### Item Delete
+### Column Delete
 
 - Description : 특정 아이템 하나를 삭제
 
 - Request
 
 ```http
-DELETE /api/items/{itemId}
+DELETE /api/columns/{columnId}
 ```
 
 - Response
