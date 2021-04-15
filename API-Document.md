@@ -18,6 +18,47 @@ POST /api/cards
 no response body
 ```
 
+### Card Read
+
+- Description : 모든 카드 목록 조회
+
+- Request
+
+```http
+GET /api/cards
+```
+
+- Response
+
+```
+[
+   {
+     "cardId":1,
+     "title":"title1",
+     "content":"content1",
+     "isApp":true,
+     "position":65535,
+     "createdTime":"2021-04-12 13:41:12"
+   }, 
+   { 
+     "cardId":2,
+     "title":"title2",
+     "content":"content2",
+     "isApp":true,
+     "position":131070,
+     "createdTime":"2021-04-12 13:41:12"
+   }, 
+   {
+     "cardId":3,
+     "title":"title3",
+     "content":"content3",
+     "isApp":false,
+     "position":262140,
+     "createdTime":"2021-04-12 13:41:12"
+   }
+]
+```
+
 ### Card Update
 
 - Description : 특정 카드 하나를 수정
