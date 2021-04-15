@@ -12,6 +12,12 @@
 POST /api/cards
 ```
 
+- Request Body
+
+```
+
+```
+
 - Response
 
 ```
@@ -69,6 +75,12 @@ GET /api/cards
 PUT /api/cards/{cardId}
 ```
 
+- Request Body
+
+```
+
+```
+
 - Response
 
 ```
@@ -95,7 +107,7 @@ no response body
 
 ## Column API
 
-### Column Create
+### Column Create - not used
 
 - Description : 칼럼 하나를 추가
 
@@ -111,7 +123,7 @@ POST /api/columns
 no response body
 ```
 
-### Column Read
+### Column Read - not used
 
 - Description : 특정 Column의 카드들을 모두 가져옴
 
@@ -152,7 +164,7 @@ GET /api/columns/{columnId}
 ]
 ```
 
-### Column Update
+### Column Update - not used
 
 - Description : 특정 Column을 수정 (title만 수정)
 
@@ -168,7 +180,7 @@ PUT /api/columns/{columnId}
 no response body
 ```
 
-### Column Delete
+### Column Delete - not used
 
 - Description : 특정 Column 하나를 삭제
 
@@ -201,7 +213,6 @@ GET /api/histories
 - Response
 
 ```json
-
 [
   {
      "author":"August",
