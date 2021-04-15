@@ -15,7 +15,15 @@ POST /api/cards
 - Request Body
 
 ```
-
+{
+    "cardId": 2,
+    "title": "title12",
+    "content": "woody hi",
+    "isApp": true,
+    "position": 65535,
+    "columnId": 2,
+    "createdTime": "2021-04-15 01:34:11"
+}
 ```
 
 - Response
@@ -78,7 +86,15 @@ PUT /api/cards/{cardId}
 - Request Body
 
 ```
-
+{
+    "cardId": 2,
+    "title": "title12",
+    "content": "woody hi",
+    "isApp": true,
+    "position": 65535,
+    "columnId": 2,
+    "createdTime": "2021-04-15 01:34:11"
+}
 ```
 
 - Response
